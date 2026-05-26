@@ -1,0 +1,55 @@
+[
+    {
+        "cliente": {
+            "nome": "Daniel Vorcaro",
+            "email": "bancomaster@gmail.com",
+            "telefone": "48 9 9321-2311",
+            "cidade": "Rio de Janeiro",
+            "potencial": 30000,
+            "status": "Em andamento"
+        },
+        "campanha": {
+            "titulo": "Campanha 2",
+            "descricao": "Descricao 2",
+            "inicio": "22/06/2026",
+            "fim": "22/07/2026",
+            "orcamento": 60000.0
+        }
+    },
+    {
+        "cliente": {
+            "nome": "Cliente 1",
+            "email": "cliente1contato@gmail.com",
+            "telefone": "48 9 9957-3214",
+            "cidade": "Florianopolis",
+            "potencial": 10000,
+            "status": "Novo cliente"
+        },
+        "campanha": {
+            "titulo": "Campanha 1",
+            "descricao": "Descricao 1",
+            "inicio": "26/05/2026",
+            "fim": "26/06/2026",
+            "orcamento": 50000.0
+        }
+    },
+    {
+        "cliente": {
+            "nome": "Daniel Vorcaro",
+            "email": "bancomaster@gmail.com",
+            "telefone": "48 9 9321-2311",
+            "cidade": "Rio de Janeiro",
+            "potencial": 30000,
+            "status": "Em andamento"
+        },
+        "campanha": {
+            "titulo": "Campanha 2",
+            "descricao": "Descricao 2",
+            "inicio": "22/06/2026",
+            "fim": "22/07/2026",
+            "orcamento": 60000.0
+        },
+        "nota": 10,
+        "comentario": "lkkk"
+    }
+]
